@@ -1,0 +1,494 @@
+{
+"pages": {
+"tunnels|Passages": [
+"LfgcwH5VvzaZvQpY",
+"WQnGtRPitCobayQB",
+"Sample Passage Sections"
+],
+"tunnels|Side Rooms": [
+"LfgcwH5VvzaZvQpY",
+"l9ZZ7X6CwEUDJMLe",
+"Side Rooms off the Primary Passage"
+],
+"enc7|Q249": [
+"LfgcwH5VvzaZvQpY",
+"tgyBKTJuEF9vUzrH",
+"Encounter Area Q249: The Drow Wall"
+],
+"enc7|Barracks": [
+"LfgcwH5VvzaZvQpY",
+"s1tJjpBQZNGxIfUV",
+"Eastern Building: Barracks"
+],
+"enc7|Commanders": [
+"LfgcwH5VvzaZvQpY",
+"ewDfrJUPQzdOZuRA",
+"Western Building: Commanders' Quarters"
+],
+"enc8|R247": [
+"LfgcwH5VvzaZvQpY",
+"zPfiwk8eyI6G1q0M",
+"Encounter Area R247: The Illusory Garden"
+],
+"enc8|Statue": [
+"LfgcwH5VvzaZvQpY",
+"32fi96JrXR7vMt0W",
+"The Statue: Silussa"
+],
+"enc8|Lair": [
+"LfgcwH5VvzaZvQpY",
+"S4CZZPShB5ltMWB4",
+"Secret Stair and Belgos' Chamber"
+],
+"enc9|U248": [
+"LfgcwH5VvzaZvQpY",
+"ihYTezxx2XKRDxQr",
+"Encounter Area U248: The Black Widows' Cavern"
+],
+"enc9|E": [
+"LfgcwH5VvzaZvQpY",
+"dBUS5lqUrQSqbIvH",
+"E. Deserted Lair"
+],
+"enc9|1": [
+"LfgcwH5VvzaZvQpY",
+"HOBTothTTYwKCWcb",
+"Spider Lair"
+],
+"enc9|2": [
+"LfgcwH5VvzaZvQpY",
+"bo3LmqP3SNNo2Fjl",
+"Spider Lair"
+],
+"enc9|3": [
+"LfgcwH5VvzaZvQpY",
+"9pNbmzVQTH26cHAk",
+"Spider Lair"
+],
+"enc9|4": [
+"LfgcwH5VvzaZvQpY",
+"FXQoJz7waIhx9CEx",
+"Spider Lair"
+],
+"enc9|5": [
+"LfgcwH5VvzaZvQpY",
+"XzznYTrMckka1aOX",
+"Spider Lair"
+],
+"enc9|6": [
+"LfgcwH5VvzaZvQpY",
+"9HfyQRzzhUZyC7aa",
+"Spider Lair"
+],
+"enc9|7": [
+"LfgcwH5VvzaZvQpY",
+"DoffGFoyszo5UrMr",
+"Spider Lair"
+],
+"enc9|8": [
+"LfgcwH5VvzaZvQpY",
+"sjx2VLW0sioECXT3",
+"Lair of the Queen Spider"
+],
+"vault|About": [
+"u6AUUtzJhXYIGYOd",
+"tpWdUSnRimUsiLyF",
+"About the Vault"
+],
+"vault|1": [
+"u6AUUtzJhXYIGYOd",
+"8mgEW9jtoBGhMKak",
+"The Way In"
+],
+"vault|B": [
+"u6AUUtzJhXYIGYOd",
+"8nMkJYd6VRj9RozN",
+"B. Bugbear Caves"
+],
+"vault|T": [
+"u6AUUtzJhXYIGYOd",
+"xbngtnOFPf3NsZBw",
+"T. Troglodyte Tunnels"
+],
+"vault|2": [
+"u6AUUtzJhXYIGYOd",
+"ESg63i2TMxKtQOEM",
+"The Black Tower"
+],
+"vault|3": [
+"u6AUUtzJhXYIGYOd",
+"ppPSORv9UXyynvbz",
+"The Sixteen Warehouses"
+],
+"vault|4": [
+"u6AUUtzJhXYIGYOd",
+"151lDN85g2eIMQ3k",
+"Towered Wall and Gatehouse"
+],
+"vault|5": [
+"u6AUUtzJhXYIGYOd",
+"x8xVeTANnXsH8p6F",
+"Female Fighters' Society"
+],
+"vault|6": [
+"u6AUUtzJhXYIGYOd",
+"2605FGOioIUBmtBm",
+"Merchant Villas"
+],
+"vault|7": [
+"u6AUUtzJhXYIGYOd",
+"VAdtRAYXLCif8Y94",
+"Male Fighters' Society"
+],
+"vault|8": [
+"u6AUUtzJhXYIGYOd",
+"x3S1wotnP8JzteXu",
+"The Great Gate to the City"
+],
+"vault|9": [
+"u6AUUtzJhXYIGYOd",
+"WfjcdQEmnwSQ3Opw",
+"Erelhei-Cinlu"
+],
+"vault|Lands": [
+"u6AUUtzJhXYIGYOd",
+"9WNIC9YMqfGrUwF0",
+"10-17. Lands of the Noble Families"
+],
+"vault|10": [
+"u6AUUtzJhXYIGYOd",
+"2Mn3QJa9GbdwtSUc",
+"House of Tormtor"
+],
+"vault|11": [
+"u6AUUtzJhXYIGYOd",
+"KFPsNjjADKp6DFKZ",
+"House of Everhate"
+],
+"vault|12": [
+"u6AUUtzJhXYIGYOd",
+"qD5ZZp1DnLteSvNQ",
+"House of Despana"
+],
+"vault|13": [
+"u6AUUtzJhXYIGYOd",
+"KsxuNt15gEhJFF1S",
+"House of Noquar"
+],
+"vault|14": [
+"u6AUUtzJhXYIGYOd",
+"WUr5sn5ODRvcKZgS",
+"House of Aleval"
+],
+"vault|15": [
+"u6AUUtzJhXYIGYOd",
+"qSb0VyKh0TjNDK1J",
+"House of Kilsek"
+],
+"vault|16": [
+"u6AUUtzJhXYIGYOd",
+"PpQW6Qe08XfOZrTJ",
+"House of Godeep"
+],
+"vault|17": [
+"u6AUUtzJhXYIGYOd",
+"BUOKbTgTqC3vqaCf",
+"House of Eilservs"
+],
+"vault|18": [
+"u6AUUtzJhXYIGYOd",
+"QzBhazVBb3nHkuhx",
+"Entrance to the Egg of Lolth and the Lesser Temple"
+],
+"vault|19": [
+"u6AUUtzJhXYIGYOd",
+"02UBLthyJkphRzKf",
+"The Great Fane of the Demoness Lolth"
+],
+"vault|20": [
+"u6AUUtzJhXYIGYOd",
+"t9wRuXpzR78PPRkZ",
+"Wharf Cavern"
+],
+"fane0|1": [
+"JDWoyRuNGhka4JWY",
+"tYiJdCAWRCayPS2T",
+"Arrival"
+],
+"fane0|2": [
+"JDWoyRuNGhka4JWY",
+"L706ehuAZqnmyDNm",
+"Place of Sacrifice"
+],
+"fane0|3": [
+"JDWoyRuNGhka4JWY",
+"HRGIr9cY8wbmwIhc",
+"The Jet Altar"
+],
+"fane0|4": [
+"JDWoyRuNGhka4JWY",
+"ElhtKmV4JYbI5ZKa",
+"Webbed Passage"
+],
+"fane0|5": [
+"JDWoyRuNGhka4JWY",
+"lVdIVNmugxnIWnRR",
+"The Web of Lolth"
+],
+"fane0|6": [
+"JDWoyRuNGhka4JWY",
+"SD0npecbKhilwhUw",
+"Cells and Cubicles"
+],
+"fane0|7": [
+"JDWoyRuNGhka4JWY",
+"8eRUqUUyhWtwEYHU",
+"Secret Way to the Wharf"
+],
+"fane1|1": [
+"ULcyZgELFiO61kB0",
+"w5rMSouCCv9qpxR3",
+"Balustraded Steps"
+],
+"fane1|2": [
+"ULcyZgELFiO61kB0",
+"zMFP4vkIV23k6KyU",
+"Foyer"
+],
+"fane1|3": [
+"ULcyZgELFiO61kB0",
+"knEPfxoVWmraYKqr",
+"Altar of Offerings"
+],
+"fane1|4": [
+"ULcyZgELFiO61kB0",
+"OtGsJeuWQtejFVG0",
+"Altar of Blood"
+],
+"fane1|5": [
+"ULcyZgELFiO61kB0",
+"1iE1rnk7cOVpp2vS",
+"Meditation Area"
+],
+"fane1|6": [
+"ULcyZgELFiO61kB0",
+"WvV8hV2PDjgaoRs5",
+"Meditation Area (Mother of Pearl)"
+],
+"fane1|7": [
+"ULcyZgELFiO61kB0",
+"CNGvkgKwAnQbfVu2",
+"Council Chamber"
+],
+"fane1|8": [
+"ULcyZgELFiO61kB0",
+"mFU6uK8xNR1DxThx",
+"Council Chamber"
+],
+"fane1|9": [
+"ULcyZgELFiO61kB0",
+"JAtJ6z3WPzQfsKE0",
+"Guard Room"
+],
+"fane1|10": [
+"ULcyZgELFiO61kB0",
+"szNMLXF8OYUcRuH0",
+"Guard Room"
+],
+"fane1|11": [
+"ULcyZgELFiO61kB0",
+"LQcuIThk64NQwcnr",
+"The Great Temple Area"
+],
+"fane1|12": [
+"ULcyZgELFiO61kB0",
+"nhWMKbaVqraQCkH0",
+"Web Stairs Up"
+],
+"fane1|13": [
+"ULcyZgELFiO61kB0",
+"5XJngPrEWggb9Ze2",
+"Web Stairs Down"
+],
+"fane1|14": [
+"ULcyZgELFiO61kB0",
+"d9zSDXYyZeTgyd1V",
+"The Astral Gate"
+],
+"fane1|15": [
+"ULcyZgELFiO61kB0",
+"2j7JGrm7FnL8EkGy",
+"Guard Post"
+],
+"fane1|16": [
+"ULcyZgELFiO61kB0",
+"zlyqTf2wtxw2udzb",
+"Guard Post"
+],
+"fane1|17": [
+"ULcyZgELFiO61kB0",
+"nj0iJa7m3e9Owxyo",
+"Slave Quarters"
+],
+"fane1|18": [
+"ULcyZgELFiO61kB0",
+"MZqCeIUXWssnt72l",
+"Slave Quarters"
+],
+"fane2|About": [
+"58F6UVKQtLbn8wwi",
+"4WOyoDavDuQHaDvO",
+"Level 2: Guards Area"
+],
+"fane2|1": [
+"58F6UVKQtLbn8wwi",
+"e58HECLsGyURkkqj",
+"Officers' Quarters"
+],
+"fane2|2": [
+"58F6UVKQtLbn8wwi",
+"GacGrTSzm2QM58wG",
+"Officers' Quarters"
+],
+"fane2|3": [
+"58F6UVKQtLbn8wwi",
+"U6bLMHgCL3kG35Hd",
+"Officers' Quarters"
+],
+"fane2|4": [
+"58F6UVKQtLbn8wwi",
+"IHQtcp0VpFA6opq5",
+"Guards' Quarters"
+],
+"fane2|5": [
+"58F6UVKQtLbn8wwi",
+"TZXrexwrZC42Conr",
+"Guards' Quarters"
+],
+"fane2|6": [
+"58F6UVKQtLbn8wwi",
+"dT790tJed2tVEN8Y",
+"Guards' Quarters"
+],
+"fane2|7": [
+"58F6UVKQtLbn8wwi",
+"vDjddGuCdWNkywmu",
+"Guards' Quarters"
+],
+"fane2|8": [
+"58F6UVKQtLbn8wwi",
+"1df2tzCzm9kj5tgj",
+"Trainees' Barracks"
+],
+"fane2|9": [
+"58F6UVKQtLbn8wwi",
+"p5BWZQRTOj0MZSt2",
+"Trainees' Barracks"
+],
+"fane2|10": [
+"58F6UVKQtLbn8wwi",
+"XeVrQZkChUtgGfvT",
+"Trainees' Barracks"
+],
+"fane2|11": [
+"58F6UVKQtLbn8wwi",
+"AY1DV42LNQVHKXJ7",
+"Trainees' Barracks"
+],
+"fane2|12": [
+"58F6UVKQtLbn8wwi",
+"KkU9XLLdIh4zxOIF",
+"Commanders' Quarters"
+],
+"fane2|13": [
+"58F6UVKQtLbn8wwi",
+"9WipjxAS2JNvP72L",
+"Open Hall"
+],
+"fane3|About": [
+"RkqePCNUGg1I8csO",
+"XENg1JjertOBRUEW",
+"Level 3: The Underpriestesses"
+],
+"fane3|1": [
+"RkqePCNUGg1I8csO",
+"tJWmYM2dWfsInzyh",
+"Clerics' Quarters"
+],
+"fane3|2": [
+"RkqePCNUGg1I8csO",
+"85V1BW9T28Kcws7W",
+"Priestess's Chamber"
+],
+"fane3|3": [
+"RkqePCNUGg1I8csO",
+"1OQTIi5ok7ruvFrc",
+"Vlondril's Suite"
+],
+"fane3|4": [
+"RkqePCNUGg1I8csO",
+"TOmZwm3BQ0W3ncOR",
+"Dining Hall"
+],
+"fane3|5": [
+"RkqePCNUGg1I8csO",
+"zFRAkArOglDZKf4Q",
+"Inidil's Chambers"
+],
+"fane3|6": [
+"RkqePCNUGg1I8csO",
+"yWZdnQIS1YeST4MG",
+"Priestess's Room"
+],
+"fane3|7": [
+"RkqePCNUGg1I8csO",
+"RUH2pnrN7YSIJVJj",
+"Clerics' Quarters"
+],
+"fane4|About": [
+"IDE1vCCKUYK4e2mM",
+"ux1qub9uTjyvYzcJ",
+"Level 4: Officers of the Guard"
+],
+"fane4|1": [
+"IDE1vCCKUYK4e2mM",
+"JmJGOpqtheqRwmNu",
+"Administration and Lounge"
+],
+"fane4|2": [
+"IDE1vCCKUYK4e2mM",
+"hO5vWciZmPDtvLpH",
+"Captains' Quarters"
+],
+"fane4|3": [
+"IDE1vCCKUYK4e2mM",
+"h0EPCZAJqkLG5V2O",
+"Pellanistra's Quarters"
+],
+"fane5|About": [
+"U5CbFxkH0ow4VlK5",
+"cKpoX5nPMQSbejQv",
+"Level 5: Charinida's Domain"
+],
+"fane5|1": [
+"U5CbFxkH0ow4VlK5",
+"zkCTKGn1LS8G9QEp",
+"Lounge"
+],
+"fane5|2": [
+"U5CbFxkH0ow4VlK5",
+"drQHbjvZWxWydG7R",
+"Bed Chamber"
+],
+"fane5|3": [
+"U5CbFxkH0ow4VlK5",
+"h6WX08ctxs5oZSvc",
+"Secret Cell"
+],
+"fane5|4": [
+"U5CbFxkH0ow4VlK5",
+"XRiAa5XplASoIc5W",
+"Treasury of the Fane"
+]
+}
+}

@@ -1,0 +1,376 @@
+[
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "D3",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A metallic baton (48 charges in the Q249 commander&#x27;s wand). Range 6&quot;. Each blob covers 4 square feet with a gummy substance that sticks things together: hands to what they hold, arms to shields, limbs to bodies. Whatever is struck and globbed sticks permanently to any other such object.</li><li>Alcohol, such as that in wine, dissolves it. The bond is usually far stronger than the things it holds, so an exceptionally strong creature might tear itself apart straining to get free: a creature of Intelligence 2 to 6 must save; those of 7 or more are smart enough to stop.</li><li>A blob that misses still hits something.</li></ul><p class=\"item-ref\">D3 Vault of the Drow, Q249; also city gate commander, Houses Tormtor and Eilservs</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Wand of Viscid Globs",
+"_id": "kHOaZGuJvvRglLnx",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "D3",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A 10-foot spear that discharges negative force on a hit: 3-12 damage in addition to the weapon&#x27;s normal damage, and a target failing a save vs. poison loses 1-4 life energy levels.</li><li>6 charges.</li></ul><p class=\"item-ref\">D3 Vault of the Drow, Female Fighters&#x27; Society, Fane level 2, House Noquar, hunting party leaders</p>",
+"rolls": [
+{
+"label": "Negative force damage",
+"kind": "dmg",
+"formula": "3d4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Levels drained (failed save)",
+"kind": "other",
+"formula": "1d4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Death Lance",
+"_id": "hIM1MiR6yMMeLmDQ",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "D3",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Looks like a normal wand; 50 charges.</li><li>It can project a strand (1&quot; range) lasting 3 rounds that equals a rope of entanglement, or touch a victim (hit chance as the wielder) to poison it unless it saves vs. poison.</li></ul><p class=\"item-ref\">D3 Vault of the Drow, Fane level 3 (Vlondril, Inidil)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Spider Wand",
+"_id": "jdpIwlba3cDUMOw8",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "D3",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Lets the wearer polymorph into a lurker above of 7-foot spread (D1-2 adds: once a day, up to 2 hours, flying at normal speed).</li></ul><p class=\"item-ref\">D3 Vault of the Drow, Fane level 3 (Vlondril)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Lurker Cloak",
+"_id": "MEcZgymXzuMU2E4j",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "D3",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Once a day each: its touch causes fear (no save); a hit causes 4-24 damage; summon a type I demon; transform the holder into a type I demon for 5 rounds (compare G1-2-3).</li></ul><p class=\"item-ref\">D3 Vault of the Drow, House Despana, Lesser Temple (Baltana), Fane level 5 (Charinida)</p>",
+"rolls": [
+{
+"label": "Hit damage",
+"kind": "dmg",
+"formula": "4d6",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Demon Staff",
+"_id": "rq2GHijDJrt7EDWs",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "D3",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Strikes 6 times at one opponent as a 6 HD monster with +6 to hit, 6 damage per hit.</li><li>3 simultaneous hits: the opponent is at -4 on attacks for 3 rounds. 6 simultaneous hits: the victim also permanently loses 1 point of Dexterity and is at -4 on attacks for 6 rounds.</li><li>Usable only by clerics wearing a special ring (Eclavdra has the rings). If it is taken or destroyed, both lesser rods are destroyed too, and Eclavdra will have a rod of rulership.</li></ul><p class=\"item-ref\">D3 Vault of the Drow, House Eilservs</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Great Tentacle Rod",
+"_id": "IapPMhOFvMoT2pwn",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "D3",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Two rods, each striking 3 times at one opponent as a 3 HD monster with +3 to hit, 3 damage per hit.</li><li>First rod: if all 3 tentacles hit at once, double damage and the opponent is slowed for 9 rounds. Second rod: if all 3 hit at once, double damage and the right or left arm is weak and useless for 9 rounds.</li><li>Usable only by clerics wearing the special ring. If either was taken or destroyed earlier, the Eilservs have duplicates.</li></ul><p class=\"item-ref\">D3 Vault of the Drow, House Eilservs</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Lesser Tentacle Rods",
+"_id": "5asnJjGbfkStCVDc",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "D3",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A gold statue about 1 foot long and as wide where the legs project, weighing some 10 pounds (so hollow). It has 6 spider legs, the foremost pair those of a human or elf with hands, and a drow face peering from between the great spider eyes. 6 spider eyes and 2 drow eyes are black sapphires (2 x 10,000, 2 x 5,000, 2 x 2,000, 2 x 1,000 gp). 4 spinnerets on its bulging abdomen. Radiates magic and evil.</li><li>Holding it, the possessor knows its powers: send the equivalent of a web spell up to 40&quot; by pointing the spinnerets and thinking; immunity to all webs; travel along webs as a giant spider; cause fear in large and huge spiders or command giant spiders to obey for 3-12 rounds.</li><li>Desire: anyone picking it up must save vs. poison at -2 or become convinced that only he or she can withstand its danger, so none other must ever touch it; those failing are sure anyone else who handles it will become (or has become) evil, and will attack them. Only remove curse dispels this.</li><li>Metamorphosis: for 6 days only black bristly hairs appear on the limbs (removing the idol before the end of day 6 makes them slowly vanish). From day 6 to 66 the possessor slowly turns into a giant spider: 4 vestigial legs grow, the legs change, the abdomen swells, mandibles and new multi-lensed eyes appear. On day 67 the change is complete and irreversible, with the mind of a giant spider. Cure disease, remove curse and atonement together before day 60 reverse it 99% of the time; the chance drops 13% a day from day 60 to day 66.</li><li>Whole, it would fetch 200,000 gp in a large city, but selling it is evil; it should be destroyed. Any mutilation, such as removing the gem eyes, destroys its powers and its curse.</li></ul><p class=\"item-ref\">D3 Vault of the Drow, Encounter area U248, lair 8</p>",
+"rolls": [
+{
+"label": "Rounds of command",
+"kind": "other",
+"formula": "3d4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Golden Idol of Lolth",
+"_id": "d621ZT6lICwbiRMu",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "D3",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Pinkish (roseate, cinnabar) lenses of polarized crystal worn over the eyes. Not magical, so detect magic does not find them.</li><li>In the Vault they give ultravisual sight: clear vision to 240 yards and dim to 480, and the Vault&#x27;s true colors. Shriekers and violet fungi can be told from other fungi at 90 to 100 feet, and yellow mold shows vivid scarlet.</li></ul><p class=\"item-ref\">D3 Vault of the Drow, found throughout the Vault</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Cinnabar Eye Cusps",
+"_id": "3XxQCjsdKuTId4NL",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "D3",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A platinum ring set with a black opal, plainly worth 10,000 gp.</li><li>Worn by a troglodyte, it stops the wearer exuding the revulsion stench.</li><li>A non-troglodyte who puts it on must save vs. magic. Failure: a polymorph curse turns the wearer into a troglodyte (roll system shock). Success: the wearer can surround himself or herself with an odor at 4 feet that affects opponents as an angry troglodyte&#x27;s stench, can easily see any troglodyte in visual range (negating their chameleon power), and is unaffected by trog musk.</li></ul><p class=\"item-ref\">D3 Vault of the Drow, Vault area T</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Ring of the Troglodytes",
+"_id": "BWdz7qKdWWymedrQ",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "D3",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>20 charges. While charges last the wearer is impervious to any form of poison.</li></ul><p class=\"item-ref\">D3 Vault of the Drow, Fane level 4 (Pellanistra)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Ring of Anti-Venom",
+"_id": "cMzSwCZ45KOZ3pR1",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "D3",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>9 magical hand crossbow bolts, 3 of each kind.</li><li>Stunning: a 10-foot radius blast stuns for 1-4 rounds. Blinding: a burst of light in a 10-foot radius blinds all who fail a save vs. magic for 1-4 rounds. Stinking vapors: a 30 by 30 by 20 foot cloud equal to a stinking cloud spell.</li></ul><p class=\"item-ref\">D3 Vault of the Drow, House Eilservs</p>",
+"rolls": [
+{
+"label": "Rounds stunned or blinded",
+"kind": "other",
+"formula": "1d4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Drow Crossbow Bolts (Eilservs)",
+"_id": "UytaLvfyqAecHtbq",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "D3",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Silver-black spider silk sail of each Fane galley. Set, it holds the ship still against any current up to 15 knots; moves it at 3 knots without wind or across still water; adds 3 knots with a current or wind or under oars; and negates adverse winds or currents up to 15 knots, so rowing upwind or upstream is easy.</li></ul><p class=\"item-ref\">D3 Vault of the Drow, Vault area 20, Wharf Cavern</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Spider Silk Sail",
+"_id": "hMVhlO8c2VnBe0m0",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "D3",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Revealed if Lolth flees or is slain in her current form. A remove curse opens it; whoever opens it is geased to enter the astral gate on level 1 (room 14) and confront Lolth, or die trying.</li><li>Inside: an iron pyramid, a silver sphere, a bronze eight-pointed star and a cube of pale blue crystal, of value and use only in Q1 Queen of the Demonweb Pits.</li></ul><p class=\"item-ref\">D3 Vault of the Drow, Fane dungeon area 5</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Platinum Egg of Lolth",
+"_id": "bQ9vPX5mafq50llE",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "D3",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>8 silver-threaded hangings, each embroidered with a spider with 2 rubies of 1,000 gp as eyes.</li><li>If any creature but Charinida touches one, the spider becomes a giant black widow (36 hp; attacks as 6 HD; saves vs. its poison at -2). Charinida can bring any to life with an incantation (3 segments to speak, 4 more to take effect).</li></ul><p class=\"item-ref\">D3 Vault of the Drow, Fane level 5, room 1</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Spider Tapestry",
+"_id": "MHvwlJh1RcoE0eoD",
+"folder": "Items"
+}
+]

@@ -1,0 +1,2828 @@
+[
+{
+"_id": "QgbPszfRWSnK4FEi",
+"name": "Passage: Primary",
+"formula": "1d20",
+"replacement": true,
+"displayRoll": true,
+"folder": "D3",
+"description": "<p>Primary passage: 1 in 10 chance per hex (1 mile). Beyond the encounter areas, only drow merchants, patrols or servants are met in the primary passage to the drow homeland; ignore other results.</p>",
+"results": [
+{
+"_id": "SEkBS0UgHZqALvKP",
+"type": "text",
+"text": "Drow patrol, males",
+"description": "Drow patrol, males",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "hF27kKyfqOoCG8J1",
+"type": "text",
+"text": "Giant slug (50%) / purple worm (50%)",
+"description": "Giant slug (50%) / purple worm (50%)",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "VFXFsU9ea7xlixEh",
+"type": "text",
+"text": "1-4 trolls with 9-16 troglodytes",
+"description": "1-4 trolls with 9-16 troglodytes",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "EnFQJ1VI6QKci73k",
+"type": "text",
+"text": "Drow merchants, small train",
+"description": "Drow merchants, small train",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "yVo7rdK5oBtMakjC",
+"type": "text",
+"text": "Rust monster (50%) / 2-5 fire beetles (50%)",
+"description": "Rust monster (50%) / 2-5 fire beetles (50%)",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "kBd5a3MuellwDMRH",
+"type": "text",
+"text": "Drow merchants, small train",
+"description": "Drow merchants, small train",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "AmAww5P3exJ7PZbg",
+"type": "text",
+"text": "Drow patrol, females",
+"description": "Drow patrol, females",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ljRcfBctbzSeO38w",
+"type": "text",
+"text": "1-4 violet fungi with 2-8 shriekers (50%) / 2-5 subterranean lizards (50%)",
+"description": "1-4 violet fungi with 2-8 shriekers (50%) / 2-5 subterranean lizards (50%)",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "BAlaQW5qW0bUbl33",
+"type": "text",
+"text": "Drow merchants, medium train",
+"description": "Drow merchants, medium train",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "9WlHLSkJYgezuiLW",
+"type": "text",
+"text": "3-12 shriekers",
+"description": "3-12 shriekers",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ety9f2ERtQxYtOSd",
+"type": "text",
+"text": "Drow merchants, small train",
+"description": "Drow merchants, small train",
+"range": [
+11,
+11
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "uZpsKpWU212aYdxE",
+"type": "text",
+"text": "Type I, II or III demon (50%) / 2-5 fire beetles (50%)",
+"description": "Type I, II or III demon (50%) / 2-5 fire beetles (50%)",
+"range": [
+12,
+12
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "M4DHsP028jtFWS9J",
+"type": "text",
+"text": "2-5 ghasts with 9-16 ghouls (50%) / 2-5 giant spiders (50%)",
+"description": "2-5 ghasts with 9-16 ghouls (50%) / 2-5 giant spiders (50%)",
+"range": [
+13,
+13
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "PBb05fW3EykgSwDS",
+"type": "text",
+"text": "Drow patrol, mixed",
+"description": "Drow patrol, mixed",
+"range": [
+14,
+14
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "rikJ7k2jHVJPdqbo",
+"type": "text",
+"text": "1-4 violet fungi with 2-8 shriekers",
+"description": "1-4 violet fungi with 2-8 shriekers",
+"range": [
+15,
+15
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Ux7D3Shr5832GeUv",
+"type": "text",
+"text": "19-24 bugbears with 25-30 slaves",
+"description": "19-24 bugbears with 25-30 slaves",
+"range": [
+16,
+16
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "DDRO7SvIfykSNj6H",
+"type": "text",
+"text": "Drow merchants, large train",
+"description": "Drow merchants, large train",
+"range": [
+17,
+17
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "s361t1nou77irgez",
+"type": "text",
+"text": "Drow patrol, mixed",
+"description": "Drow patrol, mixed",
+"range": [
+18,
+18
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "uwxiepsmUBR8KZbm",
+"type": "text",
+"text": "Black pudding (33%) / ochre jelly (33%) / gray ooze (33%)",
+"description": "Black pudding (33%) / ochre jelly (33%) / gray ooze (33%)",
+"range": [
+19,
+19
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "zA6oGbHZzV9tngnD",
+"type": "text",
+"text": "Drow patrol, mixed",
+"description": "Drow patrol, mixed",
+"range": [
+20,
+20
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "VbuKMFztMhdPQFXR",
+"name": "Passage: Secondary",
+"formula": "1d20",
+"replacement": true,
+"displayRoll": true,
+"folder": "D3",
+"description": "<p>Secondary passage: 1 in 12 chance per hex (1 mile).</p>",
+"results": [
+{
+"_id": "jYYzwWA4REKV1WhK",
+"type": "text",
+"text": "5-8 shriekers",
+"description": "5-8 shriekers",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Ew59JggjKEcgGoiq",
+"type": "text",
+"text": "2-5 giant spiders (67%) / giant spitting snake (33%)",
+"description": "2-5 giant spiders (67%) / giant spitting snake (33%)",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "MHsoVGC3BUL6haL3",
+"type": "text",
+"text": "Drow patrol, mixed",
+"description": "Drow patrol, mixed",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "425bqrNGiJ2oWfod",
+"type": "text",
+"text": "Drow merchants, small train",
+"description": "Drow merchants, small train",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "KEW3OPh5Q0fX7X0G",
+"type": "text",
+"text": "Lurker above (50%) / 2-5 fire beetles (50%)",
+"description": "Lurker above (50%) / 2-5 fire beetles (50%)",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ZXu1wET0el70wFE6",
+"type": "text",
+"text": "4-16 shadows (50%) / Drow merchants, small train (50%)",
+"description": "4-16 shadows (50%) / Drow merchants, small train (50%)",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "mggURnRpAtA8xVvh",
+"type": "text",
+"text": "Giant slug (50%) / 2-5 giant spiders (50%)",
+"description": "Giant slug (50%) / 2-5 giant spiders (50%)",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "2h1WS8spixSrA9ET",
+"type": "text",
+"text": "2 subterranean lizards (huge, +4 hp per die)",
+"description": "2 subterranean lizards (huge, +4 hp per die)",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "R5nGwOxLAQGoDElq",
+"type": "text",
+"text": "Drow patrol, mixed",
+"description": "Drow patrol, mixed",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ymjOkVoTKmi2WNrf",
+"type": "text",
+"text": "5-20 piercers (50%) / type I, II, III or IV demon (50%)",
+"description": "5-20 piercers (50%) / type I, II, III or IV demon (50%)",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "pM7ikTLlhp1oPyHC",
+"type": "text",
+"text": "Rust monster (50%) / Drow merchants, small train (50%)",
+"description": "Rust monster (50%) / Drow merchants, small train (50%)",
+"range": [
+11,
+11
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "RFMLheVbIP9sPNrv",
+"type": "text",
+"text": "Drow patrol, mixed",
+"description": "Drow patrol, mixed",
+"range": [
+12,
+12
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "bQYYiRyW3xZLVlLS",
+"type": "text",
+"text": "2-5 ghasts with 9-16 ghouls",
+"description": "2-5 ghasts with 9-16 ghouls",
+"range": [
+13,
+13
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Rj1Q8VQWoBlJdxaJ",
+"type": "text",
+"text": "13-18 bugbears with 19-24 slaves",
+"description": "13-18 bugbears with 19-24 slaves",
+"range": [
+14,
+14
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "aSssi8M6hVolcYNM",
+"type": "text",
+"text": "Purple worm (50%) / 2-5 fire beetles (50%)",
+"description": "Purple worm (50%) / 2-5 fire beetles (50%)",
+"range": [
+15,
+15
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "eGF0YxHYWrUpVYfn",
+"type": "text",
+"text": "2-5 ropers (50%) / Drow merchants, small train (50%)",
+"description": "2-5 ropers (50%) / Drow merchants, small train (50%)",
+"range": [
+16,
+16
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Vxbl71RfXLz9EZus",
+"type": "text",
+"text": "Drow merchants, medium train",
+"description": "Drow merchants, medium train",
+"range": [
+17,
+17
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "3Y0zn1GBf7TD1z73",
+"type": "text",
+"text": "Drow patrol, males",
+"description": "Drow patrol, males",
+"range": [
+18,
+18
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "BKsUZ6ozcDrD9IHg",
+"type": "text",
+"text": "2-8 huge spiders",
+"description": "2-8 huge spiders",
+"range": [
+19,
+19
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "2h5PWy77yCn2p1Q5",
+"type": "text",
+"text": "1-4 shriekers with 1-4 violet fungi",
+"description": "1-4 shriekers with 1-4 violet fungi",
+"range": [
+20,
+20
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "cY3Sw9udEYWYcDtJ",
+"name": "Passage: Tertiary",
+"formula": "1d20",
+"replacement": true,
+"displayRoll": true,
+"folder": "D3",
+"description": "<p>Tertiary passage: 1 in 12 chance per hex (1 mile).</p>",
+"results": [
+{
+"_id": "vlXKPbgJCnEbXCcy",
+"type": "text",
+"text": "Lurker above (50%) / 2-5 subterranean lizards (50%)",
+"description": "Lurker above (50%) / 2-5 subterranean lizards (50%)",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "zyn1Rzls8bSjUFqI",
+"type": "text",
+"text": "2-5 xorn (50%) / Drow merchants, small train (50%)",
+"description": "2-5 xorn (50%) / Drow merchants, small train (50%)",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "OfX1maof1MrhBHNv",
+"type": "text",
+"text": "Drow patrol, mixed",
+"description": "Drow patrol, mixed",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "GgNtxkXvjZrtdFLg",
+"type": "text",
+"text": "1-2 umber hulks (50%) / 2-5 ghasts with 9-16 ghouls (50%)",
+"description": "1-2 umber hulks (50%) / 2-5 ghasts with 9-16 ghouls (50%)",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "O5mBfEcJNnY2L4ca",
+"type": "text",
+"text": "Drow merchants, small train",
+"description": "Drow merchants, small train",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "9QglxCL9CKvSDWQA",
+"type": "text",
+"text": "Rust monster (50%) / 2-5 giant spiders (50%)",
+"description": "Rust monster (50%) / 2-5 giant spiders (50%)",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "I3OatTqA5vSGT5Ma",
+"type": "text",
+"text": "5-20 piercers (50%) / 2-8 Deep Gnomes (50%)",
+"description": "5-20 piercers (50%) / 2-8 Deep Gnomes (50%)",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "gb2KJWvFzWzYgtbw",
+"type": "text",
+"text": "Green slime (50%) / Drow patrol, mixed (50%)",
+"description": "Green slime (50%) / Drow patrol, mixed (50%)",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "SRHpgVSvQeziC5K7",
+"type": "text",
+"text": "2-5 giant spiders",
+"description": "2-5 giant spiders",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "wXn3CoPQa3s8CDFF",
+"type": "text",
+"text": "2-5 subterranean lizards",
+"description": "2-5 subterranean lizards",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Jj6cUaIvJTaK3Mdi",
+"type": "text",
+"text": "Vampire (50%) / 2-5 fire beetles (50%)",
+"description": "Vampire (50%) / 2-5 fire beetles (50%)",
+"range": [
+11,
+11
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "OJWnZcqMiEf73zyw",
+"type": "text",
+"text": "1-4 violet fungi with 1-4 shriekers",
+"description": "1-4 violet fungi with 1-4 shriekers",
+"range": [
+12,
+12
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "5OaXW32okfPSL0qi",
+"type": "text",
+"text": "Drow merchants, small train",
+"description": "Drow merchants, small train",
+"range": [
+13,
+13
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "c2qCjD7zqQ1sOUGz",
+"type": "text",
+"text": "5-20 piercers (50%) / 2-8 Deep Gnomes (50%)",
+"description": "5-20 piercers (50%) / 2-8 Deep Gnomes (50%)",
+"range": [
+14,
+14
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "6W3hscf2tiHkdyjG",
+"type": "text",
+"text": "Drow patrol, mixed",
+"description": "Drow patrol, mixed",
+"range": [
+15,
+15
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "vnBmpFjuLpMw0o4X",
+"type": "text",
+"text": "2-8 huge spiders",
+"description": "2-8 huge spiders",
+"range": [
+16,
+16
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "vKgyjopmUGcusQym",
+"type": "text",
+"text": "1-4 shambling mounds (50%) / 2-8 shriekers (50%)",
+"description": "1-4 shambling mounds (50%) / 2-8 shriekers (50%)",
+"range": [
+17,
+17
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "x0tMMCzoBDIticvj",
+"type": "text",
+"text": "Drow patrol, males",
+"description": "Drow patrol, males",
+"range": [
+18,
+18
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Bgsxgk055oxP0cSy",
+"type": "text",
+"text": "11-30 giant ants (50%) / type I, II, III or IV demon (50%)",
+"description": "11-30 giant ants (50%) / type I, II, III or IV demon (50%)",
+"range": [
+19,
+19
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "BQbYdJYKqSnlQh1V",
+"type": "text",
+"text": "Trapper",
+"description": "Trapper",
+"range": [
+20,
+20
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "Ugl6acQtg1H7qZ4s",
+"name": "Mixed Patrol: Primary Passage",
+"formula": "1d6",
+"replacement": true,
+"displayRoll": true,
+"folder": "D3",
+"description": "<p>Creatures accompanying a mixed drow patrol (2 2nd level males and a 4th level male fighter).</p>",
+"results": [
+{
+"_id": "gdDdzMc5a1yAOaO7",
+"type": "text",
+"text": "11-16 bugbears (15 hp; AC 3; heavy morning stars +2 damage, 2 heavy spears) with a leader (24 hp; attacks as 4 HD; +1 damage)",
+"description": "11-16 bugbears (15 hp; AC 3; heavy morning stars +2 damage, 2 heavy spears) with a leader (24 hp; attacks as 4 HD; +1 damage)",
+"range": [
+1,
+3
+],
+"weight": 3,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "6dcxFdGqGaWFGFnL",
+"type": "text",
+"text": "2 trolls and 11-16 troglodytes (9 hp; stone battle axe and 3 javelins) with a leader (3 HD, 14 hp; sword and 3 javelins)",
+"description": "2 trolls and 11-16 troglodytes (9 hp; stone battle axe and 3 javelins) with a leader (3 HD, 14 hp; sword and 3 javelins)",
+"range": [
+4,
+5
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "6bLXV8RWAGJWziac",
+"type": "text",
+"text": "4 ghasts and 7-12 ghouls",
+"description": "4 ghasts and 7-12 ghouls",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "hDCkrfyYnO4QGA68",
+"name": "Mixed Patrol: Secondary Passage",
+"formula": "1d6",
+"replacement": true,
+"displayRoll": true,
+"folder": "D3",
+"description": "<p>Creatures accompanying a mixed drow patrol.</p>",
+"results": [
+{
+"_id": "71ZTuxrQWLLyp8wG",
+"type": "text",
+"text": "11-14 bugbears as for the primary passage",
+"description": "11-14 bugbears as for the primary passage",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "yAQgi6lvGgrPrFpX",
+"type": "text",
+"text": "2 trolls and 11-16 troglodytes as for the primary passage",
+"description": "2 trolls and 11-16 troglodytes as for the primary passage",
+"range": [
+2,
+5
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "LaQwwmztYB9kVa0g",
+"type": "text",
+"text": "4 ghasts and 7-10 ghouls",
+"description": "4 ghasts and 7-10 ghouls",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "iLGRziwVBkj1GllY",
+"name": "Mixed Patrol: Tertiary Passage",
+"formula": "1d6",
+"replacement": true,
+"displayRoll": true,
+"folder": "D3",
+"description": "<p>Creatures accompanying a mixed drow patrol.</p>",
+"results": [
+{
+"_id": "4Zm2bb4yF3mrED54",
+"type": "text",
+"text": "2 trolls and 7-10 troglodytes as for the primary passage",
+"description": "2 trolls and 7-10 troglodytes as for the primary passage",
+"range": [
+1,
+3
+],
+"weight": 3,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "rksrWHg23Y4zcOuR",
+"type": "text",
+"text": "4 ghasts and 5-8 ghouls",
+"description": "4 ghasts and 5-8 ghouls",
+"range": [
+4,
+6
+],
+"weight": 3,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "6VEpFnsJA59jxBFM",
+"name": "Slave Bearers",
+"formula": "1d20",
+"replacement": true,
+"displayRoll": true,
+"folder": "D3",
+"description": "<p>Race of each slave bearer in a drow merchant train. Bearers are leg-chained in files of up to 6.</p>",
+"results": [
+{
+"_id": "dZmbyddz2lqtU2Lh",
+"type": "text",
+"text": "bugbear",
+"description": "bugbear",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "c1p1JiS0hZqKj32f",
+"type": "text",
+"text": "dwarf",
+"description": "dwarf",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "oRMUvaPY5z6OVAne",
+"type": "text",
+"text": "elf",
+"description": "elf",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "cBrO6GCoGQnwTTbk",
+"type": "text",
+"text": "gnoll",
+"description": "gnoll",
+"range": [
+4,
+5
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "VLOP2jISnLzsACmC",
+"type": "text",
+"text": "goblin",
+"description": "goblin",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "lJUcGZljJoI6vBzr",
+"type": "text",
+"text": "half-elf",
+"description": "half-elf",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "lPre0MrWHIUhL5pD",
+"type": "text",
+"text": "half-orc",
+"description": "half-orc",
+"range": [
+8,
+9
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "QULT9KLeR43Tkhis",
+"type": "text",
+"text": "hobgoblin",
+"description": "hobgoblin",
+"range": [
+10,
+12
+],
+"weight": 3,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "bks17AN6kfqw4dZE",
+"type": "text",
+"text": "human",
+"description": "human",
+"range": [
+13,
+17
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "lfhOkCzF4k10DjFi",
+"type": "text",
+"text": "orc",
+"description": "orc",
+"range": [
+18,
+19
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "eYQPNOBnYzu8BfJw",
+"type": "text",
+"text": "troglodyte",
+"description": "troglodyte",
+"range": [
+20,
+20
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "y0y08cjyPurNdO8i",
+"name": "Merchant Train Valuables",
+"formula": "1d100",
+"replacement": true,
+"displayRoll": true,
+"folder": "D3",
+"description": "<p>Chance of valuables: 30% small train, 45% medium, 75% large. Roll once, twice or thrice by train size.</p>",
+"results": [
+{
+"_id": "zSwexpkehEabsMAd",
+"type": "text",
+"text": "110-300 silver ingots, 100 gp weight each",
+"description": "110-300 silver ingots, 100 gp weight each",
+"range": [
+1,
+45
+],
+"weight": 45,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "eSai5VEEqNJrN7kB",
+"type": "text",
+"text": "31-50 gold ingots, 100 gp weight each",
+"description": "31-50 gold ingots, 100 gp weight each",
+"range": [
+46,
+75
+],
+"weight": 30,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "iJcAt9V3M3icdsut",
+"type": "text",
+"text": "5-10 platinum ingots, 100 gp weight each",
+"description": "5-10 platinum ingots, 100 gp weight each",
+"range": [
+76,
+80
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "WA4WeQSPvBBWXu5X",
+"type": "text",
+"text": "2-5 mithril bars, 100 gp weight each (worth 2,500 gp per bar, in the underworld only)",
+"description": "2-5 mithril bars, 100 gp weight each (worth 2,500 gp per bar, in the underworld only)",
+"range": [
+81,
+83
+],
+"weight": 3,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ahA7DQBQTKt3HVSw",
+"type": "text",
+"text": "1-4 adamantite bars, 100 gp weight each (worth 4,000 gp per bar, in the underworld only)",
+"description": "1-4 adamantite bars, 100 gp weight each (worth 4,000 gp per bar, in the underworld only)",
+"range": [
+84,
+85
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "GPQhBcBl56mLH2Sx",
+"type": "text",
+"text": "1-100 gems of 50 gp base value",
+"description": "1-100 gems of 50 gp base value",
+"range": [
+86,
+89
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "OS16BxmrhKcmIrfP",
+"type": "text",
+"text": "5-12 potions",
+"description": "5-12 potions",
+"range": [
+90,
+94
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "mBQafd1zrQmXHOY1",
+"type": "text",
+"text": "1-4 scrolls",
+"description": "1-4 scrolls",
+"range": [
+95,
+98
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "5z8tlJz6DTwCUQxU",
+"type": "text",
+"text": "1 ring or rod/staff/wand",
+"description": "1 ring or rod/staff/wand",
+"range": [
+99,
+99
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "BMG0p9IWWzlYbjwj",
+"type": "text",
+"text": "1 miscellaneous magic item",
+"description": "1 miscellaneous magic item",
+"range": [
+100,
+100
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "rIDtTtIGBk1MfdLL",
+"name": "Merchant Clan Brooches",
+"formula": "1d16",
+"replacement": true,
+"displayRoll": true,
+"folder": "D3",
+"description": "<p>All merchants in one train carry the same kind of brooch, always well hidden.</p>",
+"results": [
+{
+"_id": "05xpOORLjerxj1XY",
+"type": "text",
+"text": "blue enameled prism",
+"description": "blue enameled prism",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "gCb2oMw2ZHIo0olX",
+"type": "text",
+"text": "white enameled morel mushroom",
+"description": "white enameled morel mushroom",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "y2eR02GPCWNAY5gG",
+"type": "text",
+"text": "bronze coiled whip",
+"description": "bronze coiled whip",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "MY1lzozbzxQ054Uw",
+"type": "text",
+"text": "silver crescent",
+"description": "silver crescent",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "6lX8045uVCu0eATM",
+"type": "text",
+"text": "tan enameled puffball mushroom",
+"description": "tan enameled puffball mushroom",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ecfdGe2rc2gd4Ls0",
+"type": "text",
+"text": "iron hook, black",
+"description": "iron hook, black",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "5UdIM5utWcHjXo9G",
+"type": "text",
+"text": "russet enameled shelf fungi",
+"description": "russet enameled shelf fungi",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "xXnQyxHERg8BUcoc",
+"type": "text",
+"text": "brass chain links (3)",
+"description": "brass chain links (3)",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "QoCZwi6tjnTjBpS7",
+"type": "text",
+"text": "yellow enameled mushrooms (2)",
+"description": "yellow enameled mushrooms (2)",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "GmPSe2salGugp68g",
+"type": "text",
+"text": "pewter bars (4)",
+"description": "pewter bars (4)",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "PeaDVQZ6fRGtql95",
+"type": "text",
+"text": "violet enameled urn",
+"description": "violet enameled urn",
+"range": [
+11,
+11
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "WhsK6q0cGubSjOwW",
+"type": "text",
+"text": "pink enameled horsetail mushroom",
+"description": "pink enameled horsetail mushroom",
+"range": [
+12,
+12
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "4oavS8w0XoTdnwzh",
+"type": "text",
+"text": "red enameled gem",
+"description": "red enameled gem",
+"range": [
+13,
+13
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Dxcpcr2Ael0OlFUQ",
+"type": "text",
+"text": "lilac enameled star of 5 points",
+"description": "lilac enameled star of 5 points",
+"range": [
+14,
+14
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "qOuDBxA1AWKoWkwQ",
+"type": "text",
+"text": "green enameled lozenge",
+"description": "green enameled lozenge",
+"range": [
+15,
+15
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "M4BWDfALsHiGqI8E",
+"type": "text",
+"text": "white enameled bone",
+"description": "white enameled bone",
+"range": [
+16,
+16
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "ag16yP8VwQXe8Q7M",
+"name": "Vault: Open Terrain",
+"formula": "1d12",
+"replacement": true,
+"displayRoll": true,
+"folder": "D3",
+"description": "<p>Open terrain in the Vault: 1 in 12, check each turn. Nightmares only on the north bank of the Pitchy Flow; elsewhere roll again.</p>",
+"results": [
+{
+"_id": "VMaagdvoPJw2xPWS",
+"type": "text",
+"text": "13-18 bugbears",
+"description": "13-18 bugbears",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "FCUgajP4I0DkzMfO",
+"type": "text",
+"text": "Drow merchants, small train",
+"description": "Drow merchants, small train",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "kXcPjk4rpj8Z9SZv",
+"type": "text",
+"text": "2-8 pack lizards",
+"description": "2-8 pack lizards",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "4iqDULEWpOFIjBzi",
+"type": "text",
+"text": "5-30 troglodytes",
+"description": "5-30 troglodytes",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "o4CvyH1055N13MgH",
+"type": "text",
+"text": "1-4 nightmares",
+"description": "1-4 nightmares",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "jWJpd7FlWCY45qSq",
+"type": "text",
+"text": "2-8 bugbears with 13-24 slaves",
+"description": "2-8 bugbears with 13-24 slaves",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "xtep5QbgNHd3nYXA",
+"type": "text",
+"text": "3-12 troglodytes with 19-24 slaves",
+"description": "3-12 troglodytes with 19-24 slaves",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "VJ927oeHPuxHRLs9",
+"type": "text",
+"text": "1-4 trolls",
+"description": "1-4 trolls",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "dmGyiSXZO1PEYPHk",
+"type": "text",
+"text": "2-8 pack lizards",
+"description": "2-8 pack lizards",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "PDGkWJ6lfdbrPVL2",
+"type": "text",
+"text": "2-8 giant spiders",
+"description": "2-8 giant spiders",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "RUBnEButg5FZf3oN",
+"type": "text",
+"text": "Drow patrol, males",
+"description": "Drow patrol, males",
+"range": [
+11,
+11
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "JCOyKY6hFBtE32Cl",
+"type": "text",
+"text": "13-18 bugbears",
+"description": "13-18 bugbears",
+"range": [
+12,
+12
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "bBBruo1mAr1F3IHp",
+"name": "Vault: Fungi and Crystal Forest",
+"formula": "1d12",
+"replacement": true,
+"displayRoll": true,
+"folder": "D3",
+"description": "<p>Fungi and crystal forests: 1 in 12, check each turn.</p>",
+"results": [
+{
+"_id": "6eRLw8DkPZ4eUiwO",
+"type": "text",
+"text": "2-8 shriekers",
+"description": "2-8 shriekers",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "0Bf8XOlwl8mjSd8x",
+"type": "text",
+"text": "Yellow mold patch",
+"description": "Yellow mold patch",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "T13x1DbwgBHtJsKC",
+"type": "text",
+"text": "1-4 pack lizards",
+"description": "1-4 pack lizards",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "YuNs4kUdGqjJPZjP",
+"type": "text",
+"text": "1-4 violet fungi",
+"description": "1-4 violet fungi",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "VBFODaQ3hkuYkGZh",
+"type": "text",
+"text": "Harvesters",
+"description": "Harvesters",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "sBJCgIbvPLYxhb6l",
+"type": "text",
+"text": "Drow merchants raiding party",
+"description": "Drow merchants raiding party",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "WoXGqpGixRp2bNZz",
+"type": "text",
+"text": "Mixed band of 21-30 escaped slaves",
+"description": "Mixed band of 21-30 escaped slaves",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "pgMUlHOZ5tIzK1d4",
+"type": "text",
+"text": "1-2 shambling mounds",
+"description": "1-2 shambling mounds",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "oDIq9021GWujYcaH",
+"type": "text",
+"text": "2-8 shriekers",
+"description": "2-8 shriekers",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "aaEMvUpoY43LZswO",
+"type": "text",
+"text": "Drow patrol, females",
+"description": "Drow patrol, females",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "nu241KikIvbO4mER",
+"type": "text",
+"text": "Harvesters",
+"description": "Harvesters",
+"range": [
+11,
+11
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "KltyGDXYPWbrx64P",
+"type": "text",
+"text": "2-8 giant spiders",
+"description": "2-8 giant spiders",
+"range": [
+12,
+12
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "eHVXYywl8Ph3iMuu",
+"name": "Vault: Vault Walls",
+"formula": "1d12",
+"replacement": true,
+"displayRoll": true,
+"folder": "D3",
+"description": "<p>Along the Vault walls: 1 in 10, check each turn.</p>",
+"results": [
+{
+"_id": "KOO6xUdSunqhKFyl",
+"type": "text",
+"text": "21-40 troglodytes",
+"description": "21-40 troglodytes",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "kLAJ2tFRd1JDbvR5",
+"type": "text",
+"text": "13-16 escaped slaves",
+"description": "13-16 escaped slaves",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Isu0uclARyole8Jg",
+"type": "text",
+"text": "1-2 shambling mounds",
+"description": "1-2 shambling mounds",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "nTPmkEQtvwQJ7vKb",
+"type": "text",
+"text": "1-4 ropers",
+"description": "1-4 ropers",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "hQF2kTlKgfcGpnNy",
+"type": "text",
+"text": "1-4 trolls",
+"description": "1-4 trolls",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ri0Vet3U3YbXb8dE",
+"type": "text",
+"text": "13-18 escaped slaves",
+"description": "13-18 escaped slaves",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "84CjPaa0cfIo6fq2",
+"type": "text",
+"text": "Drow merchants raiding party",
+"description": "Drow merchants raiding party",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "9rcuUHKbRlioMB4w",
+"type": "text",
+"text": "Purple worm (50%) / umber hulk (50%)",
+"description": "Purple worm (50%) / umber hulk (50%)",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "W4WsoLNCMdhw338k",
+"type": "text",
+"text": "2-8 giant spiders",
+"description": "2-8 giant spiders",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Ce6uouCKST0czFPy",
+"type": "text",
+"text": "17-20 escaped slaves",
+"description": "17-20 escaped slaves",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "bkWuesvzRt1zJ2Zf",
+"type": "text",
+"text": "Drow noble hunting party",
+"description": "Drow noble hunting party",
+"range": [
+11,
+11
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "RyLLxSSN1UBSwade",
+"type": "text",
+"text": "1-4 subterranean lizards",
+"description": "1-4 subterranean lizards",
+"range": [
+12,
+12
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "q5WhqdDbs4tEZ6o1",
+"name": "Vault: River and Lake",
+"formula": "1d12",
+"replacement": true,
+"displayRoll": true,
+"folder": "D3",
+"description": "<p>River, lake or shore hex: 1 in 10, check each turn.</p>",
+"results": [
+{
+"_id": "C57yrZ6hqc8b6Ikg",
+"type": "text",
+"text": "Kuo-Toan spies",
+"description": "Kuo-Toan spies",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "WHCuu3ZnQ4dIe8dH",
+"type": "text",
+"text": "2 subterranean lizards",
+"description": "2 subterranean lizards",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "XFKd7oooygCaCGi0",
+"type": "text",
+"text": "2-8 giant frogs",
+"description": "2-8 giant frogs",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Dz3z8KEj4miMPhpF",
+"type": "text",
+"text": "Giant pike",
+"description": "Giant pike",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "VDmeBuU8yV1qhX0p",
+"type": "text",
+"text": "1-2 shambling mounds",
+"description": "1-2 shambling mounds",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ODsbqBzw3uMbrNW0",
+"type": "text",
+"text": "2-5 giant crayfish",
+"description": "2-5 giant crayfish",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "1MnatQdVklxj4ekY",
+"type": "text",
+"text": "Drow noble hunting party",
+"description": "Drow noble hunting party",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "fVcy5w52GjoIbq54",
+"type": "text",
+"text": "Type II demon",
+"description": "Type II demon",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "zavtmvOETejU30m4",
+"type": "text",
+"text": "2-8 poisonous frogs",
+"description": "2-8 poisonous frogs",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "hPuJYBPL1hxdZ5KA",
+"type": "text",
+"text": "Giant snapping turtle",
+"description": "Giant snapping turtle",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "WkOMx4Nta6WXygjj",
+"type": "text",
+"text": "Giant water beetle",
+"description": "Giant water beetle",
+"range": [
+11,
+11
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "NufJeidf4ggUlrSf",
+"type": "text",
+"text": "2-5 giant water spiders",
+"description": "2-5 giant water spiders",
+"range": [
+12,
+12
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "MNpvuXprNklLTq5R",
+"name": "Vault Slaves",
+"formula": "1d20",
+"replacement": true,
+"displayRoll": true,
+"folder": "D3",
+"description": "<p>Race of each slave in the Vault: work parties, harvesters, villas, estates and cells.</p>",
+"results": [
+{
+"_id": "SHno8on9rkdxeAlO",
+"type": "text",
+"text": "bugbear",
+"description": "bugbear",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Nndxj5jKK8wMGriI",
+"type": "text",
+"text": "dwarf",
+"description": "dwarf",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "goty0xCFX9JVzcqT",
+"type": "text",
+"text": "elf",
+"description": "elf",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "EOrc84woJiiyehdW",
+"type": "text",
+"text": "gnoll",
+"description": "gnoll",
+"range": [
+4,
+5
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Zrvf6x6LquGJaNMv",
+"type": "text",
+"text": "gnome (Deep Gnome)",
+"description": "gnome (Deep Gnome)",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Zogvm20UxKUInNzK",
+"type": "text",
+"text": "goblin",
+"description": "goblin",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "I05HEsZTUfyyDciW",
+"type": "text",
+"text": "half-elf",
+"description": "half-elf",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "mZ4YqhDDdScgI7ky",
+"type": "text",
+"text": "half-orc",
+"description": "half-orc",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "dwVvk52OO05KPoO7",
+"type": "text",
+"text": "hobgoblin",
+"description": "hobgoblin",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "d9BC6S68KYOHEb0N",
+"type": "text",
+"text": "human",
+"description": "human",
+"range": [
+11,
+15
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "nkdgINNeLuIr5KLD",
+"type": "text",
+"text": "Kuo-Toan",
+"description": "Kuo-Toan",
+"range": [
+16,
+17
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "AJ0dQpys2LlVsuDN",
+"type": "text",
+"text": "orc",
+"description": "orc",
+"range": [
+18,
+19
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "D2fsRGrNLBZ72kfT",
+"type": "text",
+"text": "troglodyte",
+"description": "troglodyte",
+"range": [
+20,
+20
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "zowZHTwXcEIrwVbj",
+"name": "Escaped Slave Bands",
+"formula": "1d10",
+"replacement": true,
+"displayRoll": true,
+"folder": "D3",
+"description": "<p>Mixture of slaves in an escaped band.</p>",
+"results": [
+{
+"_id": "aSFD2bmL43IgzRiL",
+"type": "text",
+"text": "elf (20%), half-elf (20%), human (60%)",
+"description": "elf (20%), half-elf (20%), human (60%)",
+"range": [
+1,
+2
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Ej03YzfFhqGsX2k7",
+"type": "text",
+"text": "half-orc (25%), human (50%), orc (25%)",
+"description": "half-orc (25%), human (50%), orc (25%)",
+"range": [
+3,
+5
+],
+"weight": 3,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "n2fKODZGqUVR9LgK",
+"type": "text",
+"text": "bugbear (25%), gnoll (50%), hobgoblin (25%)",
+"description": "bugbear (25%), gnoll (50%), hobgoblin (25%)",
+"range": [
+6,
+7
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ds83uhF0XUzDbQLv",
+"type": "text",
+"text": "goblin (20%), orc (60%), troglodyte (20%)",
+"description": "goblin (20%), orc (60%), troglodyte (20%)",
+"range": [
+8,
+9
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "oKGV2x6D3Ql9FUSx",
+"type": "text",
+"text": "dwarf (50%), gnome (30%), Deep Gnome (20%)",
+"description": "dwarf (50%), gnome (30%), Deep Gnome (20%)",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "Mpu9rUdS1Z6K5990",
+"name": "Erelhei-Cinlu: Main Thoroughfare",
+"formula": "1d20",
+"replacement": true,
+"displayRoll": true,
+"folder": "D3",
+"description": "<p>Every turn in the streets, and every 6 turns inside any establishment open to the public.</p>",
+"results": [
+{
+"_id": "F3wjJeZbpwC7F27o",
+"type": "text",
+"text": "Drow male patrol",
+"description": "Drow male patrol",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "vnnLohDXUNj4rjpf",
+"type": "text",
+"text": "Type I or IV demon",
+"description": "Type I or IV demon",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "BjbhK4sARH5V1qVA",
+"type": "text",
+"text": "Type II or III demon",
+"description": "Type II or III demon",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "XsXfsHgdciGqypL1",
+"type": "text",
+"text": "Mezzodaemon",
+"description": "Mezzodaemon",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "UqOzBArSzNecyjJ5",
+"type": "text",
+"text": "Nycadaemon",
+"description": "Nycadaemon",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "VCSgjHPgTIrDNUXQ",
+"type": "text",
+"text": "Night hag",
+"description": "Night hag",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "eiNcFenrKJ61ETRF",
+"type": "text",
+"text": "Type V or VI demon",
+"description": "Type V or VI demon",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ZK6dIrep00wrCL9y",
+"type": "text",
+"text": "Succubus",
+"description": "Succubus",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "O2bBRjIkLBbloI9k",
+"type": "text",
+"text": "5-8 ghasts",
+"description": "5-8 ghasts",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "bhUbgDr3wtN7CdgZ",
+"type": "text",
+"text": "2-5 illithids",
+"description": "2-5 illithids",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "bKDPc03GmV1eP4Yf",
+"type": "text",
+"text": "2-5 trolls",
+"description": "2-5 trolls",
+"range": [
+11,
+11
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Qit58dEzKcC0zQRH",
+"type": "text",
+"text": "Diseased beggar",
+"description": "Diseased beggar",
+"range": [
+12,
+12
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "6w3K4ePoP3cB4p8J",
+"type": "text",
+"text": "3-6 illithids",
+"description": "3-6 illithids",
+"range": [
+13,
+13
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Bu9ljRp4phzeUevC",
+"type": "text",
+"text": "Human magic-user party",
+"description": "Human magic-user party",
+"range": [
+14,
+14
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "RUovEpASPQG8mKIp",
+"type": "text",
+"text": "Drow nobles",
+"description": "Drow nobles",
+"range": [
+15,
+15
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "XccPJJvbQwYMYs7b",
+"type": "text",
+"text": "2-5 illithids",
+"description": "2-5 illithids",
+"range": [
+16,
+16
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "mW2H0F5kuVAmuOB9",
+"type": "text",
+"text": "Human cleric party",
+"description": "Human cleric party",
+"range": [
+17,
+17
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "myITeNKgvJt1SOHE",
+"type": "text",
+"text": "Succubus",
+"description": "Succubus",
+"range": [
+18,
+18
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "j0u5WOfx6PDQLOQ8",
+"type": "text",
+"text": "7-12 rakes",
+"description": "7-12 rakes",
+"range": [
+19,
+19
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ixryBx7KZGSRep66",
+"type": "text",
+"text": "2-5 thieves",
+"description": "2-5 thieves",
+"range": [
+20,
+20
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "92SpqKL7UpXWPcXw",
+"name": "Erelhei-Cinlu: Back Street or Alley",
+"formula": "1d20",
+"replacement": true,
+"displayRoll": true,
+"folder": "D3",
+"description": "<p>Back streets and alleys of the city.</p>",
+"results": [
+{
+"_id": "H6nXQgMKX4ZVkOpA",
+"type": "text",
+"text": "Drow female patrol",
+"description": "Drow female patrol",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "9OADThlicpj3juyT",
+"type": "text",
+"text": "Type I, II or III demon",
+"description": "Type I, II or III demon",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "TsgGt1Fo0cfc2OZX",
+"type": "text",
+"text": "Type IV demon or mezzodaemon",
+"description": "Type IV demon or mezzodaemon",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Kbuge37WJ3BKetSw",
+"type": "text",
+"text": "5-8 shadows",
+"description": "5-8 shadows",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "a1HzIT0nyunLD9Go",
+"type": "text",
+"text": "Vampire",
+"description": "Vampire",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "KJw4jEwZRJ1egymd",
+"type": "text",
+"text": "Night hag",
+"description": "Night hag",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "s2pViuYUjWnOpauP",
+"type": "text",
+"text": "7-12 rakes",
+"description": "7-12 rakes",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "AH1LakNrGOO8ng4U",
+"type": "text",
+"text": "Succubus",
+"description": "Succubus",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "tPX8Mzm7AL4R7DlK",
+"type": "text",
+"text": "5-8 ghasts",
+"description": "5-8 ghasts",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Tms9EXY47BR2Ujuq",
+"type": "text",
+"text": "2-5 illithids",
+"description": "2-5 illithids",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "6rpqzQ1ySKhj9TFg",
+"type": "text",
+"text": "2-5 trolls",
+"description": "2-5 trolls",
+"range": [
+11,
+11
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "jQFL4EEPb4udQidm",
+"type": "text",
+"text": "Diseased beggar",
+"description": "Diseased beggar",
+"range": [
+12,
+12
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "2pO1NvYqaM4vrjlG",
+"type": "text",
+"text": "7-12 rakes",
+"description": "7-12 rakes",
+"range": [
+13,
+13
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "63BIN0qKdhnJMSxz",
+"type": "text",
+"text": "Human magic-user party",
+"description": "Human magic-user party",
+"range": [
+14,
+14
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "uYXDD7EIWJNmRnoe",
+"type": "text",
+"text": "7-12 rakes",
+"description": "7-12 rakes",
+"range": [
+15,
+15
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "jOSX3kiheBqCSdge",
+"type": "text",
+"text": "Beggar",
+"description": "Beggar",
+"range": [
+16,
+16
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ovhNCSan0CudJw4I",
+"type": "text",
+"text": "Human cleric party",
+"description": "Human cleric party",
+"range": [
+17,
+17
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "xYtjQ6Ux6f6Y95fw",
+"type": "text",
+"text": "2-5 thieves",
+"description": "2-5 thieves",
+"range": [
+18,
+18
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "cLqILTRCYUVfnpv3",
+"type": "text",
+"text": "Succubus",
+"description": "Succubus",
+"range": [
+19,
+19
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "vZwzHtfRKBti0NlO",
+"type": "text",
+"text": "7-12 rakes",
+"description": "7-12 rakes",
+"range": [
+20,
+20
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "wMKJm794jMWpt6DR",
+"name": "Erelhei-Cinlu: Thieves",
+"formula": "1d12",
+"replacement": true,
+"displayRoll": true,
+"folder": "D3",
+"description": "<p>Race of each thief in a band.</p>",
+"results": [
+{
+"_id": "NRteM28Sd4D3mFOX",
+"type": "text",
+"text": "drow",
+"description": "drow",
+"range": [
+1,
+3
+],
+"weight": 3,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "9FwWnjC66kiOFMFL",
+"type": "text",
+"text": "dwarf",
+"description": "dwarf",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "sXj1wFX8CGjjAZVB",
+"type": "text",
+"text": "elf-drow",
+"description": "elf-drow",
+"range": [
+5,
+6
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "8Qvl6vgFcyr98XUW",
+"type": "text",
+"text": "gnome",
+"description": "gnome",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "OYgFmLgSinC5PZTT",
+"type": "text",
+"text": "half-drow",
+"description": "half-drow",
+"range": [
+8,
+9
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "CidOJbNwUgP74ief",
+"type": "text",
+"text": "half-elf",
+"description": "half-elf",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "E9VnOKlMtKT1KseU",
+"type": "text",
+"text": "half-orc",
+"description": "half-orc",
+"range": [
+11,
+11
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ZzALj7qWy3oqDXqA",
+"type": "text",
+"text": "human",
+"description": "human",
+"range": [
+12,
+12
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+}
+]
