@@ -3,7 +3,7 @@
  * Documents keep fixed ids so journal links and scene pins work; re-importing replaces them.
  */
 const MID = "frpg1e-d3";
-const DATA_VERSION = "1";
+const DATA_VERSION = "2";
 const ROOT = "Vault of the Drow";
 
 async function json(f) { return (await fetch(`modules/${MID}/data/${f}`)).json(); }
@@ -35,7 +35,7 @@ async function importAdventure({ confirm = true } = {}) {
   if (!game.user.isGM) return;
   if (confirm) {
     const ok = await foundry.applications.api.DialogV2.confirm({ window: { title: "Import D3 Vault of the Drow" },
-      content: "<p>Import Vault of the Drow into this world: 10 journals, 76 actors, 15 items, 18 roll tables and 10 scenes with walls, doors and area pins?</p><p class=\"hint\">Re-importing replaces the module's own documents (your edits to them are lost); nothing else is touched.</p>",
+      content: "<p>Import Vault of the Drow into this world: 10 journals, 76 actors, 15 items, 18 roll tables and 16 scenes with walls, doors and area pins?</p><p class=\"hint\">Re-importing replaces the module's own documents (your edits to them are lost); nothing else is touched.</p>",
       rejectClose: false });
     if (!ok) { await game.settings.set(MID, "dataVersion", DATA_VERSION); return; }
   }

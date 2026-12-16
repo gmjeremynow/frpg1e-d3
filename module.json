@@ -1,8 +1,8 @@
 {
   "id": "frpg1e-d3",
   "title": "D3 Vault of the Drow for 1e FRPG",
-  "description": "Dungeon Module D3 Vault of the Drow for 1E Fantasy RPG, restated in plain words: ten color battle map scenes (passage sections, encounter areas Q249, R247 and U248, and the Great Fane of Lolth from its dungeon to its fifth level) with traced walls, doors, secret doors and a pin on every keyed area; journals for every area of the encounter pieces, the Vault (Black Tower, warehouses, fighting societies, merchant villas, Erelhei-Cinlu, the eight noble houses, the Egg of Lolth and the Wharf Cavern) and the Fane; 76 monsters and characters; the module's unique items; and random encounter, merchant, brooch and slave tables. Imports into the world on first load.",
-  "version": "0.1.0",
+  "description": "Dungeon Module D3 Vault of the Drow for 1E Fantasy RPG, restated in plain words: sixteen color map scenes (an overview of the whole Vault with a pin on every keyed area; battle maps for passage sections, encounter areas Q249, R247 and U248, a road, a river, a fungi forest, the towered wall and the wharf; and the Great Fane of Lolth from its dungeon to its fifth level) with traced walls, doors, secret doors and a pin on every keyed area; journals for every area of the encounter pieces, the Vault (Black Tower, warehouses, fighting societies, merchant villas, Erelhei-Cinlu, the eight noble houses, the Egg of Lolth and the Wharf Cavern) and the Fane; 76 monsters and characters; the module's unique items; and random encounter, merchant, brooch and slave tables. Imports into the world on first load.",
+  "version": "0.2.0",
   "compatibility": { "minimum": "14", "verified": "14" },
   "authors": [ { "name": "Jeremy Clifford" } ],
   "relationships": {
@@ -15,5 +15,5 @@
   "library": false,
   "url": "https://github.com/gmjeremynow/frpg1e-d3",
   "manifest": "https://github.com/gmjeremynow/frpg1e-d3/releases/latest/download/module.json",
-  "download": "https://github.com/gmjeremynow/frpg1e-d3/releases/download/v0.1.0/frpg1e-d3.zip"
+  "download": "https://github.com/gmjeremynow/frpg1e-d3/releases/download/v0.2.0/frpg1e-d3.zip"
 }

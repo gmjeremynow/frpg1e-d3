@@ -26,7 +26,7 @@ def ul(xs): return "<ul>" + "".join(f"<li>{x}</li>" for x in xs) + "</ul>" if xs
 PARTS = [  # (journal title, folder, intro pages, areas)
  ("D3 Vault: Introduction", "D3", d3.INTRO, None),
  ("D3 Vault: Passages and Encounter Areas", "D3", None, d3.AREAS_TUNNEL + d3.AREAS_Q249 + d3.AREAS_R247 + d3.AREAS_U248),
- ("D3 Vault: The Vault of the Drow", "D3", None, d3.AREAS_VAULT),
+ ("D3 Vault: The Vault of the Drow", "D3", None, d3.AREAS_VAULT + d3.AREAS_TERRAIN),
  ("D3 Great Fane: Dungeon", "Great Fane", None, d3.AREAS_F0),
  ("D3 Great Fane: Level 1", "Great Fane", None, d3.AREAS_F1),
  ("D3 Great Fane: Level 2", "Great Fane", None, d3.AREAS_F2),

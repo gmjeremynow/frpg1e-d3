@@ -125,7 +125,7 @@ dict(id="8", title="Lair of the Queen Spider", scene="enc9", gm=[
 V = "vault"
 AREAS_VAULT = [
 dict(id="About", title="About the Vault", scene=V, gm=[
-  "The Vault map is not among this module's scenes; these pages follow the module's numbered key.",
+  "The Vault scene is a color overview map with a pin on every keyed area (the villas 6a-6p all open the Merchant Villas page; the noble estates open their house pages). Measuring on it is approximate: the printed hex map is 240 yards a hex. Battle maps for a road, a river, a fungi forest, the towered wall and the wharf are separate scenes.",
   "Wandering monsters: four area types, open terrain, fungi and crystal forests, vault walls, and river (including the tributary and lake areas as well as the Pitchy Flow). Open terrain and forests: 1 in 12, check each turn. Vault walls and river or lake shore hexes: 1 in 10, check each turn. Erelhei-Cinlu (8 and 9) has its own tables.",
   "Colors: under the strange light of the stony drow heavens, normal eyes see only blacks and grays with bluish tinges. Infravision shows blues, purples and dull reds; all yellows look green. Ultravision makes every color glow and scintillate. Give monsters any reasonable odd color: indigo worms, lavender trolls, puce bugbears.",
   "Bugbears met in the Vault: armed males (15 hp each; shields and ring mail jacks, AC 3; heavy morning stars +2 damage; 1 throwing spear). One leader (24 hp) attacks as a 4 HD monster with +1 damage and carries his merchant clan's brooch. Each has 2-8 gp, the leader 5-30.",
@@ -198,7 +198,7 @@ dict(id="4", title="Towered Wall and Gatehouse", scene=V, gm=[
   "The gatehouse holds 24 more 3rd level female fighters, 2 5th level captains and a 7th level commander (42 hp; buckler +3, chain +3, Dex 17: AC -5) with dagger +3, short sword +3, atlatl and 3 javelins of lightning. Its armory holds triple a tower armory's weapons. The commander has 6 more javelins of lightning in a secret floor compartment in her room on the second floor.",
   "If attacked they sound the alarm; everyone in towers and gatehouse arms and rushes to the battlements, and a courier runs to inform the Grand Mistress (5).",
   "None of them carry treasure, and no money or valuables beyond those noted are in the towers or gatehouse.",
-  "Only female drow fighters or representatives of the noble houses may pass the wall; all others are turned away."],
+  "Only female drow fighters or representatives of the noble houses may pass the wall; all others are turned away.", "Map note: the Towered Wall and Road battle map fits this wall where the road crosses it (2 round towers with a gated passage between them). The fenced building on that map is not described in the module."],
   actors=["Drow Female Fighter (3rd level)", "Drow Female Captain (5th level)"]),
 dict(id="5", title="Female Fighters' Society", scene=V, gm=[
   "This military sisterhood supposedly counters all other factions in direct service of Lolth. 8 sorority buildings each house 40 female 2nd level trainees (10 hp each; AC 1; dagger +1 and sword +1). Each building's armory: 40 hand crossbows, 80 cases of 10 bolts, 10 atlatls, 60 javelins and 2 chests of 1,000 sleep poison applications each. Besides the barracks there are 5 small rooms: 4 house a 4th level female each (20 hp; AC -2; dagger +2, short sword +2, hand crossbow and 10 bolts), and the largest the 6th level sorority captain (33 hp; AC -4; dagger +3, short sword +3, atlatl and 3 javelins). None has treasure. Each building is defensible: heavy bronze-bound doors, shuttered windows, arrow slits, walls several feet thick.",
@@ -313,13 +313,25 @@ dict(id="19", title="The Great Fane of the Demoness Lolth", scene=V, gm=[
   "See the Great Fane journals and scenes (Dungeon and Levels 1-5)."],
   actors=["Gargoyle", "Shadow"]),
 dict(id="20", title="Wharf Cavern", scene=V, gm=[
-  "The Fane keeps a secret base here; its agents travel the Pitchy Flow and the Svartjet and even the Sunless Sea at times. It is reached by the secret way from the Fane dungeon (dungeon area 7): a secret door, a 4-foot corridor and steps down to a 10-foot tunnel. (The wharf is not drawn on the battle maps.)",
+  "The Fane keeps a secret base here; its agents travel the Pitchy Flow and the Svartjet and even the Sunless Sea at times. It is reached by the secret way from the Fane dungeon (dungeon area 7): a secret door, a 4-foot corridor and steps down to a 10-foot tunnel. Use the Wharf and Galleys battle map; it shows the jetty and the two galleys but not the cavern's walls.",
   "Moored at a stone jetty are 2 small black galleys, about 40 feet long with 8 oars a side, adorned with type II demon figureheads. 6 ghasts (20 hp each) and 66 ghouls (10 hp each) live in the cavern as guards and crew.",
   "If Lolth's name is spoken as one first sets foot on a ship, its figurehead wakes to a semi-living state as forward lookout, and if the vessel is attacked it comes to full life (72 hp) to protect the galley. If the first creature boarding does not speak her name, the figurehead comes to full life and attacks the trespassers. If slain it returns magically to the figurehead, powerless until a human sacrifice and a prayer to Lolth restore the demon to the sculpture.",
   "The first ship bears the dark elven runes IN LOLTH'S NAME; the second is named LOLTH COMMANDS.",
   "Each galley has a sail of silver-black spider silk with magical power. Set, it holds the ship still against any current up to 15 knots, moves it 3 knots without wind or across still water, adds 3 knots with a current or wind or under oars, and negates adverse winds or currents up to 15 knots, so travel upwind or upstream is easy by rowing.",
   "A galley holds 16 rowers, 24 others and food and water for all for about 2 weeks, with room for about 100 cubic feet of cargo."],
   actors=["Ghast", "Ghoul", "Demon, Type II"], items=["Spider Silk Sail"]),
+]
+
+AREAS_TERRAIN = [
+dict(id="Road", title="Battle Map: Road", scene="road", gm=[
+  "A section of crystal-strewn road through open Vault terrain, with low ridges and a small pool. Use it for encounters on the Vault roads (open terrain table: 1 in 12, check each turn).",
+  "The module gives this map no key of its own."]),
+dict(id="River", title="Battle Map: River", scene="river", gm=[
+  "A stretch of river with a fungi forest on one bank and a road above a ridge. Use it for river, lake or shore encounters (1 in 10, check each turn) or for open terrain or forest encounters near the water. Nightmares are met only on the north bank of the Pitchy Flow.",
+  "The module gives this map no key of its own."]),
+dict(id="Forest", title="Battle Map: Fungi Forest", scene="forest", gm=[
+  "Dense fungi and crystal forest with small pools and a road along its edge. Use it for forest encounters (1 in 12, check each turn): shriekers, violet fungi and yellow mold look like the other fungi unless someone wears the eye cusps.",
+  "The module gives this map no key of its own."]),
 ]
 
 # ---------------------------------------------------------------- the great fane
